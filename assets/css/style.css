@@ -2,6 +2,9 @@ h1 {
   color: black;
   background-color: blueviolet;
 }
+h1:hover {
+  background-color: brown;
+}
 p {
   color: black;
   background-color: blue;
